@@ -10,6 +10,12 @@ pip install git+https://github.com/tabi/tplegal-proofreading.git
 
 Python 3.10+, zależności: `lxml`, `defusedxml`.
 
+**Projekt Claude „Zczytywacz” (od 12.2026):** pakiet instaluje się ze skilla organizacji
+`zczytywacz` (źródło: `skill/SKILL.md`), bo tryb Auto blokuje instalację z GitHuba
+z instrukcji Projektu. Nowa wersja = nowy wheel (`uv build --wheel`) w katalogu skilla,
+poprawiona nazwa pliku w `skill/SKILL.md`, zip i upload nowej wersji w
+Organization settings → Plugins & skills. Sam merge/tag na GitHubie NIE dociera do zespołu.
+
 ## Trzy komendy
 
 ```bash

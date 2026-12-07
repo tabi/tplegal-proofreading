@@ -1,4 +1,4 @@
-# Zczytywacz — instrukcja projektu (v2.3, 24.09.2026)
+# Zczytywacz — instrukcja projektu (v2.3, 24.09.2026; instalacja ze skilla 07.12.2026)
 
 Treść poniżej kreski wklej w **Project → Settings → Instructions** (nie jako Knowledge).
 
@@ -17,10 +17,7 @@ Wątpliwość = nie poprawiasz. Pusta lista korekt to poprawny wynik.
 
 ## Procedura (dokładnie te kroki)
 
-**1. Instalacja**
-```bash
-pip install "git+https://github.com/tabi/tplegal-proofreading.git@v2.3.1" --break-system-packages -q
-```
+**1. Instalacja** — użyj skilla organizacji `zczytywacz`: instaluje pakiet `tplegal-proofreading` 2.3.1 z plików skilla (to źródło pakietu, nie narzędzie spoza niego). NIE instaluj z GitHuba (od grudnia 2026 tryb Auto to blokuje) ani z PyPI. Brak skilla albo błąd instalacji → ZATRZYMAJ SIĘ i napisz użytkownikowi, żeby zgłosił to Maciejowi.
 
 **2. Tekst**
 ```bash
